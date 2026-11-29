@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T08:34:13Z",
+  "generated": "2026-11-29T09:31:00Z",
   "image": "deckcraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.20.0",
       "arch": "aarch64",
-      "generated": "2026-11-29T08:33:28Z",
+      "generated": "2026-11-29T09:30:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
