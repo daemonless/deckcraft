@@ -18,12 +18,8 @@ Open-source, clean-room reimplementation of Microsoft PowerPoint in Rust, served
 | **Source** | [https://github.com/storytold/deckcraft](https://github.com/storytold/deckcraft) |
 | **Website** | [https://getartcraft.com/apps/deckcraft](https://getartcraft.com/apps/deckcraft) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -101,6 +97,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **DeckCraft** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install deckcraft
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -147,6 +151,11 @@ Open `http://<server>:8089` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `80` | TCP | Web UI (the editor runs in the browser; files open and save on the visitor's device) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
