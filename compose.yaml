@@ -3,7 +3,7 @@ name: deckcraft
 x-daemonless:
   title: "DeckCraft"
   icon: ":material-presentation:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Open-source, clean-room reimplementation of Microsoft PowerPoint in Rust, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/storytold/deckcraft"
   web_url: "https://getartcraft.com/apps/deckcraft"
